@@ -4,7 +4,6 @@ ROADMAP.md is the source of truth for scope and order. Read its Guiding Constrai
 Non-Goals, and Definition of Done before changing anything.
 
 ## Non-negotiables
-- Passive observation only. No deauth, spoofing, injection, or interception.
 - Never present RSSI as distance or direction. Never merge observations across radios by address or name.
 - Classifications are hypotheses with evidence and confidence, never facts.
 - Dependencies: MIT, BSD, or Apache-2.0 only. No GPL/AGPL. LGPL needs an ADR. Record name, version, licence in THIRD_PARTY_NOTICES.

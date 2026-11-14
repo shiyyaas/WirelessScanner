@@ -28,6 +28,15 @@ data class ObservationEntity(
     val rawPayloadBytes: ByteArray, // Stored as blob
     val metadataJson: String // Serialized map or JSON string
 ) {
+    val receiverIdentifier: String
+        get() = receiverSourceIdentifier
+
+    val receiverDisplayName: String
+        get() = receiverSourceDisplayName
+
+    val rawPayloadHex: String
+        get() = rawPayloadBytes.joinToString("") { "%02x".format(it) }
+
     fun toDomain(): Observation {
         val receiverSource: ReceiverSource = when (receiverSourceType) {
             "EXTERNAL_USB" -> ReceiverSource.ExternalUsb(
