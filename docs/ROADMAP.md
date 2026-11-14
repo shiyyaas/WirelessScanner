@@ -7,6 +7,7 @@ This roadmap defines the planned evolution of WirelessScanner. Each phase builds
 
 ## How MVPs work in this roadmap
 
+EACH PHASE SHOULD PROVIDE A MVP.
 Every phase has an **MVP**: the smallest slice that delivers a user-visible outcome, can be verified on a real device, and respects the guiding constraints below. A phase is **MVP-complete** when its MVP checklist is done and the app is shippable. Everything under **Beyond MVP** is hardening and polish that can be scheduled later or cut without breaking the phase's purpose.
 
 | Phase | MVP outcome |

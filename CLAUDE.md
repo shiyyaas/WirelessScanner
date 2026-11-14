@@ -2,6 +2,7 @@
 
 ROADMAP.md is the source of truth for scope and order. Read its Guiding Constraints,
 Non-Goals, and Definition of Done before changing anything.
+EACH PHASE SHOULD PROVIDE A MVP.
 
 ## Non-negotiables
 - Never present RSSI as distance or direction. Never merge observations across radios by address or name.

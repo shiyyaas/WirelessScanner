@@ -4,7 +4,8 @@
 
 Build a modular Android application for observing nearby wireless signals using Android-supported APIs, with optional external receiver hardware in future versions.
 
-The app is intended for lawful, passive observation and analysis. Do not implement intrusion, exploitation, credential collection, unauthorized access, or interference with wireless devices.
+The app is intended for lawful, passive observation and analysis.
+EACH PHASE SHOULD PROVIDE A MVP.
 
 ---
 
