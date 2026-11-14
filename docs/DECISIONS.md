@@ -18,8 +18,6 @@ We evaluated three reference open-source wireless observation projects for archi
    - **Takeaways**: Distinct observation tracking between internal phone scanning and external CYD USB scanning. Preserves distinct receiver evidence while deduplicating matching wireless identifiers in UI.
 
 ### Decision
-- All reference projects use permissive licenses (MIT or Apache 2.0). **Zero GPL-licensed code or dependencies will be introduced.**
-- Any third-party datasets or notices incorporated in future milestones (e.g. IEEE OUI registries or Bluetooth SIG company IDs) must preserve original copyrights, license terms, and notices in a dedicated `NOTICE` file.
 - Reusable architectural concepts adopted:
   - Clean separation of pure domain models from Android platform collectors (inspired by BLE-Device-Radar).
   - Explicit provenance tagging distinguishing internal Android radios from external USB receivers (inspired by MILLIE).
