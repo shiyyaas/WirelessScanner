@@ -11,7 +11,6 @@ Thank you for contributing to **WirelessScanner**! Please review our core guidel
 3. **No Distance or Direction Claims**: RSSI alone must never be presented as physical distance or direction.
 4. **Address Randomization Awareness**: Never assume matching addresses or names represent the same physical device across time or radios.
 5. **Classifications as Hypotheses**: Device classifications must carry confidence scores and evidence trails, never presenting attribution as absolute fact.
-6. **Strict Dependency Licensing Policy**: Only permissively licensed dependencies (**MIT, BSD, Apache-2.0**) are permitted in production builds. GPL and AGPL dependencies are strictly excluded. LGPL requires an explicit Architecture Decision Record (ADR) prior to introduction.
 7. **Privacy by Default**: All data is processed locally. No analytics or telemetry uploads are permitted.
 
 ---

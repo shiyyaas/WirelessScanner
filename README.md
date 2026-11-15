@@ -97,7 +97,3 @@ To run all builds and tests using the Gradle wrapper:
 - [Privacy Policy](docs/PRIVACY.md)
 
 ---
-
-## License
-
-WirelessScanner is licensed under the Apache License 2.0.

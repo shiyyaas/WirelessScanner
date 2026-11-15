@@ -32,7 +32,6 @@ Every phase has an **MVP**: the smallest slice that delivers a user-visible outc
 2. **Provenance first.** Every observation records its receiver source, timestamp, raw identifier, and signal strength. Evidence is never synthesized.
 3. **Hypotheses, not facts.** Classifications carry confidence and an evidence trail. OUI or company-ID attribution is never proof of an operator's identity or intent.
 4. **No physical claims from RSSI.** RSSI alone is never presented as distance or direction. Matching addresses or names across radios never implies the same physical device (address randomization).
-5. **Dependency policy.** Only permissively licensed dependencies (MIT, BSD, Apache-2.0). GPL/AGPL are excluded. LGPL requires an explicit ADR before use. Every adopted dependency or reused file is recorded with version, licence, and notices.
 6. **Privacy by default.** On-device processing, no network upload, sensitive databases excluded from backup, location tagging strictly opt-in, no analytics by default.
 7. **Platform honesty.** The app only reports what Android's supported APIs expose, and the UI says so when results are throttled, cached, or incomplete.
 
@@ -134,7 +133,7 @@ Closes the gap between what the project claims and what has been verified. The r
 ## Phase 5: ESP32 USB Receiver Infrastructure
 
 **MVP:** with one ESP32-S3 plugged in over USB OTG, the user grants permission and sees its observations in the feed, tagged as external. Unplugging it does not crash the app.
-- [ ] **ADR: USB serial approach.** Choose between Android's USB Host API directly and a library. Check the licence of any library at the exact version before adopting it. Some `usb-serial-for-android` READMEs and forks describe older releases as LGPL-2.1, so confirm the current licence against the dependency policy.
+- [ ] **ADR: USB serial approach.** Choose between Android's USB Host API directly and a library. Check the licence of any library at the exact version before adopting it.
 - [ ] **Minimal protocol spec** in `docs/`: newline-delimited JSON with `schemaVersion`, `receiverId`, `firmwareVersion`, and the observation fields. Unknown fields are ignored.
 - [ ] **`:core:receiver-usb` module** for USB CDC serial communication, isolated from Android UI.
 - [ ] **Parser** that counts and skips malformed lines instead of crashing, with unit tests against golden fixture files.

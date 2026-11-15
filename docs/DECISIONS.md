@@ -5,15 +5,12 @@
 ### Context
 We evaluated three reference open-source wireless observation projects for architecture and design patterns:
 1. **Fieldwatch** (`https://github.com/OffGridPete/Fieldwatch`):
-   - **License**: MIT License (`Copyright (c) 2026 Off Grid Pete LLC`). AndroidX/Kotlin libraries are Apache-2.0. Third-party datasets (IEEE OUI, Bluetooth SIG) have separate notices.
    - **Architecture**: Single `:app` module, passive observation focus, signature library, pairing flood detection, GNSS interference, cell connection monitoring.
    - **Takeaways**: Strong focus on passive-only operation, offline operation, avoiding false identity claims, and clear privacy considerations.
 2. **BLE-Device-Radar** (`https://github.com/necdetzr/BLE-Device-Radar`):
-   - **License**: Apache License 2.0 (`necdetzr`).
    - **Architecture**: Multi-module Now-in-Android style architecture (`:app`, `:core:ble`, `:core:data`, `:core:database`, `:core:model`, `:feature:radar`, etc.).
    - **Takeaways**: Clean Unidirectional Data Flow (UDF), Compose Material 3 implementation, version catalog usage (`libs.versions.toml`), clear repository contracts.
 3. **MILLIE** (`https://github.com/IDEAGREY/MILLIE`):
-   - **License**: MIT License (`idea grey`).
    - **Architecture**: Separated Android application and ESP32 CYD USB firmware (`millie2/android` and `millie2/firmware`).
    - **Takeaways**: Distinct observation tracking between internal phone scanning and external CYD USB scanning. Preserves distinct receiver evidence while deduplicating matching wireless identifiers in UI.
 
